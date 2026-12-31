@@ -1,0 +1,33 @@
+name: Device / Integration Report
+description: Report a device compatibility issue, QNN HTP latency anomaly, or integration question.
+title: "[Device] "
+labels: ["integration"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device & SoC
+      placeholder: e.g. Galaxy S26 Ultra (SM-S948B, Hexagon HTP v85)
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: ONNX Runtime & QNN SDK Versions
+      placeholder: e.g. ORT 1.21.0 / QNN SDK 2.32
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model File & Resolution
+      placeholder: e.g. glint-sr-nano-2x-fast-540p-int8.onnx
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Logs
+      description: Share observed latency, error messages, or Vulkan Pass C / QNN initialization logs.
+    validations:
+      required: true

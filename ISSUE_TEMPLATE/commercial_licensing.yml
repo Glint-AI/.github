@@ -1,0 +1,40 @@
+name: Commercial Licensing Inquiry
+description: Request a commercial license, custom model target, or proprietary integration agreement for Glint technologies.
+title: "[Licensing] "
+labels: ["licensing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your interest in licensing **Glint** technologies for commercial use. Please share a brief overview of your project below.
+  - type: input
+    id: org
+    attributes:
+      label: Company / Organization
+      placeholder: e.g. Acme Studio
+    validations:
+      required: true
+  - type: dropdown
+    id: product
+    attributes:
+      label: Glint Technology
+      options:
+        - Glint SR Nano (Spatial Super-Resolution)
+        - Custom resolution / silicon target
+        - Multiple Glint technologies
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Product & Integration Scope
+      description: Describe target platforms (Android SoCs, desktop, embedded), distribution model, and estimated volume.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred Contact (Email / Handle)
+      placeholder: name@company.com
+    validations:
+      required: true

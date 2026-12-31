@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#161D2B"/>
+      <stop offset="60%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#06080D"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="p1" x1="64" y1="12" x2="109" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="19" y1="16" x2="74" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B8CA5"/>
+      <stop offset="100%" stop-color="#303C50"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="74" y1="42" x2="109" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="p4" x1="19" y1="64" x2="74" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#283347"/>
+      <stop offset="100%" stop-color="#161D2B"/>
+    </linearGradient>
+    <linearGradient id="p5" x1="19" y1="89" x2="109" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F293B"/>
+      <stop offset="100%" stop-color="#111724"/>
+    </linearGradient>
+    <linearGradient id="wt" x1="0" y1="10" x2="250" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="wi" x1="114" y1="8" x2="127" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#dots)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+  <line x1="140" y1="1" x2="1060" y2="1" stroke="url(#rim)" stroke-width="1.5"/>
+
+  <!-- Centered Lockup: Obsidian Prism + Chiseled GLINT (total width ~414px, centered at x=600) -->
+  <g transform="translate(388 64)">
+    <!-- Obsidian Prism Mark (96x96) -->
+    <g transform="scale(0.84)">
+      <polygon points="64,12 74,56 44,66 19,38" fill="url(#p2)"/>
+      <polygon points="19,38 44,66 19,90" fill="#1C2536"/>
+      <polygon points="44,66 74,56 64,89 19,90" fill="url(#p4)"/>
+      <polygon points="64,89 109,90 64,116 19,90" fill="url(#p5)"/>
+      <polygon points="109,38 109,90 64,89 74,56" fill="url(#p3)"/>
+      <polygon points="64,12 109,38 74,56" fill="url(#p1)"/>
+      <path d="M64 12L74 56L109 38" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.92" stroke-linejoin="round"/>
+      <path d="M64 12L109 38V90L64 116L19 90V38Z" stroke="#F8FAFC" stroke-opacity="0.24" stroke-width="1.2"/>
+    </g>
+
+    <!-- Chiseled Vector GLINT Wordmark -->
+    <g transform="translate(128 11) scale(1.16)">
+      <path d="M14 12H46V19H17L11 25V49L17 55H41V42H27L33 35H48V62H14L4 52V22L14 12Z" fill="url(#wt)"/>
+      <path d="M66 12H73V55H102L95 62H66V12Z" fill="url(#wt)"/>
+      <path d="M119 29.5L126 22.5V62H119V29.5Z" fill="url(#wt)"/>
+      <path d="M119 18.5L126 11.5V18L119 25V18.5Z" fill="url(#wi)"/>
+      <path d="M143 62V12H151L178 49V12H185V62H177L150 25V62H143Z" fill="url(#wt)"/>
+      <path d="M203 12H249L242 19H229.5V62H222.5V19H203V12Z" fill="url(#wt)"/>
+    </g>
+  </g>
+
+  <!-- Crisp single-line technical descriptor -->
+  <text x="600" y="216" text-anchor="middle" fill="#94A3B8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" font-weight="500" letter-spacing="0.4">
+    AI Research &amp; Engineering  &#8226;  Efficient Neural Architectures  &#8226;  Hardware-Native Inference
+  </text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="p1" x1="64" y1="12" x2="109" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="19" y1="16" x2="74" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="74" y1="42" x2="109" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="p4" x1="19" y1="64" x2="74" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="p5" x1="19" y1="89" x2="109" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <polygon points="64,12 74,56 44,66 19,38" fill="url(#p2)"/>
+  <polygon points="19,38 44,66 19,90" fill="#CBD5E1"/>
+  <polygon points="44,66 74,56 64,89 19,90" fill="url(#p4)"/>
+  <polygon points="64,89 109,90 64,116 19,90" fill="url(#p5)"/>
+  <polygon points="109,38 109,90 64,89 74,56" fill="url(#p3)"/>
+  <polygon points="64,12 109,38 74,56" fill="url(#p1)"/>
+  <path d="M64 12L74 56L109 38" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.7" stroke-linejoin="round"/>
+  <path d="M64 12L109 38V90L64 116L19 90V38Z" stroke="#0F172A" stroke-opacity="0.18" stroke-width="1.2"/>
+</svg>
