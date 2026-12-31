@@ -29,33 +29,36 @@
 
 **Glint** is an AI research and engineering organization building efficient, real-time AI models and inference technologies—spanning neural graphics (super-resolution, frame generation, video synthesis), computer vision, and next-generation on-device AI.
 
-Our model families scale cleanly across hardware tiers—from **Nano** (phones, tablets, handhelds, and low-power edge devices) up to **Medium** and beyond (PC and desktop GPUs)—all engineered to run locally with zero cloud dependency.
+Our model families scale cleanly across hardware tiers—starting with [**`glint-sr-nano`**](https://github.com/Glint-AI/glint-sr-nano) (phones, tablets, handhelds, and low-power edge devices)—all engineered to run locally with zero cloud dependency.
 
 ## Research & Technology Ecosystem
 
 | Project | Tier / Target | Overview | Status |
 | :--- | :--- | :--- | :---: |
-| [**glint-sr-nano**](https://github.com/Glint-AI/glint-sr-nano) | Mobile & Low-Power Spatial SR | Real-time `1.5×–4×` AI super-resolution in standard ONNX (`1.66–4.47 ms` @ 1080p on mobile NPU) for phones, tablets, handhelds, and edge devices | **v4.4.0** |
-| **`glint-sr-medium`** | PC / Desktop Spatial SR | Higher-capacity real-time super-resolution engineered for desktop and laptop GPUs | *Planned* |
-| **`glint-vsr`** | Temporal / Video AI | Next-generation temporal video super-resolution research | *Research* |
-| **`glint-runtime`** | Inference Infrastructure | Reusable cross-device NPU + GPU execution SDK with on-device compilation and caching | *In Development* |
+| [**`glint-sr-nano`**](https://github.com/Glint-AI/glint-sr-nano) | Mobile & Low-Power Spatial SR | Real-time `1.5×–4×` AI super-resolution in standard ONNX (`1.66–4.47 ms` @ 1080p on mobile NPU) for phones, tablets, handhelds, and edge devices | **v4.4.0** |
+| **`glint-sr-small`** | Handhelds & Low-Power PCs | Lightweight spatial super-resolution tuned for gaming handhelds, integrated graphics (iGPUs), and low-wattage laptops | *Planned* |
+| **`glint-sr-medium`** | Mid-Range PCs | Balanced quality-and-performance super-resolution for mainstream desktop and laptop GPUs without dedicated AI hardware | *Planned* |
+| **`glint-sr-large`** | Mid-Range PCs (Tensor) | High-detail super-resolution leveraging Tensor/AI cores for faster inference on mid-range RTX and AI-capable GPUs | *Planned* |
+| **`glint-sr-xlarge`** | High-End PCs (Tensor) | Maximum-fidelity real-time super-resolution designed for flagship desktop GPUs with dedicated Tensor/AI acceleration | *Planned* |
+| **`glint-vsr`** | Temporal / Video SR | Next-generation multi-frame temporal video super-resolution research | *Research* |
 
 ## Core Focus
 
-- **Scalable Model Families** — Purpose-built tiers from ultra-lightweight mobile/edge (`Nano`) to high-fidelity PC/desktop (`Medium`), without sacrificing real-time responsiveness.
+- **Scalable Model Families** — Purpose-built tiers from ultra-lightweight mobile/edge (`glint-sr-nano`) to high-fidelity PC/desktop (`glint-sr-xlarge`), without sacrificing real-time responsiveness.
 - **High-Fidelity Quantization** — Low-precision inference engineered to preserve fine visual detail and perceptual sharpness.
 - **Cross-Silicon Portability** — Standard ONNX model delivery that adapts cleanly across mobile NPUs, Apple Silicon, desktop GPUs, and embedded accelerators.
-- **Real-Hardware Verification** — Every release is evaluated on physical hardware alongside unseen game and 1080p60 video benchmarks.
+- **Real-Hardware Verification** — Every release is evaluated on physical hardware alongside unseen game and video benchmarks.
 
 ## Licensing & Partnerships
 
 Public Glint model packs are available free for **personal, academic, research, and non-commercial use** under **CC BY-NC-ND 4.0** through official GitHub Releases.
 
-For **commercial licensing, OEM/ISV integration, custom silicon targets, or research partnerships**, submit a [Commercial Licensing Inquiry](https://github.com/Glint-AI/glint-sr-nano/issues/new?template=commercial_licensing.yml) through GitHub.
+Planning to use Glint in a commercial product, app, or paid service? **Please reach out and ask first** — commercial use requires permission, so just submit a quick [Commercial Licensing Inquiry](https://github.com/Glint-AI/glint-sr-nano/issues/new?template=commercial_licensing.yml) on GitHub (also for OEM/ISV integration, custom silicon targets, or research partnerships).
 
 ## Support Research & Training Compute
 
-Training AI models takes serious GPU compute — especially now that GPUs and electricity cost more than ever `:(`.  
+Training AI models takes serious GPU compute — especially now that GPUs and electricity cost more than ever :(.
+
 If Glint's models are useful to you, voluntary one-time tips help fund GPU training runs and R&D for upcoming models *(no perks or commercial rights attached)*:
 
 [![Sponsor Glint on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-0f172a?style=flat-square&logo=githubsponsors&logoColor=ea4aaa&labelColor=1e293b)](https://github.com/sponsors/Glint-AI)
