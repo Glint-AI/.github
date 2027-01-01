@@ -35,7 +35,7 @@ Our model families scale cleanly across hardware tiers—starting with [**`glint
 
 | Project | Tier / Target | Overview | Status |
 | :--- | :--- | :--- | :---: |
-| [**`glint-sr-nano`**](https://github.com/Glint-AI/glint-sr-nano) | Mobile & Low-Power Spatial SR | Real-time `1.5×–4×` AI super-resolution in standard ONNX (`1.66–4.47 ms` @ 1080p on mobile NPU) for phones, tablets, handhelds, and edge devices | **v4.4.0** |
+| [**`glint-sr-nano`**](https://github.com/Glint-AI/glint-sr-nano) | Mobile & Low-Power Spatial SR | Real-time `1.5×–4×` AI super-resolution in standard ONNX (`1.66–4.47 ms` @ 1080p on mobile NPU) for phones, tablets, handhelds, and edge devices | **v1.0.0** |
 | **`glint-sr-small`** | Handhelds & Low-Power PCs | Lightweight spatial super-resolution tuned for gaming handhelds, integrated graphics (iGPUs), and low-wattage laptops | *Planned* |
 | **`glint-sr-medium`** | Mid-Range PCs | Balanced quality-and-performance super-resolution for mainstream desktop and laptop GPUs without dedicated AI hardware | *Planned* |
 | **`glint-sr-large`** | Mid-Range PCs (Tensor) | High-detail super-resolution leveraging Tensor/AI cores for faster inference on mid-range RTX and AI-capable GPUs | *Planned* |
